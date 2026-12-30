@@ -80,13 +80,27 @@ export default function ExpertiseIndexPage() {
             className="text-maroon font-semibold underline"
           >
             wooden driveway gates
-          </Link>{" "}
-          or{" "}
+          </Link>
+          ,{" "}
           <Link
             href="/expertise/wardrobes-and-storage/fitted-wardrobes"
             className="text-maroon font-semibold underline"
           >
             fitted wardrobes
+          </Link>
+          ,{" "}
+          <Link
+            href="/expertise/windows/conservation-windows"
+            className="text-maroon font-semibold underline"
+          >
+            conservation area windows
+          </Link>{" "}
+          or{" "}
+          <Link
+            href="/expertise/doors/bifold-doors"
+            className="text-maroon font-semibold underline"
+          >
+            bifold doors
           </Link>
           .
         </p>

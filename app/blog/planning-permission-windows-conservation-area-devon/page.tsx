@@ -244,8 +244,14 @@ export default function ArticlePage() {
             >
               casement windows
             </Link>{" "}
-            for period properties across Devon for over 25 years, and we are
-            used to talking to conservation officers directly.
+            for period properties across Devon for over 25 years, including{" "}
+            <Link
+              href="/expertise/windows/conservation-windows"
+              className="text-maroon font-semibold underline"
+            >
+              windows for listed buildings and conservation areas
+            </Link>
+            , and we are used to talking to conservation officers directly.
           </p>
           <p>
             <strong>

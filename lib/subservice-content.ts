@@ -275,6 +275,122 @@ export const subServiceContent: Record<
         },
       ],
     },
+    "conservation-windows": {
+      parentSlug: "windows",
+      parentLabel: "Windows",
+      slug: "conservation-windows",
+      h1: "Conservation Area & Listed Building Windows",
+      title: "Listed & Conservation Area Windows in Exeter",
+      metaDescription:
+        "Conservation area and listed building windows made to order in Exeter. Period-matched sections, slim double glazing options and conservation-officer-ready detail.",
+      intro:
+        "Replacement windows for listed buildings and conservation areas across Devon, made to match the original sections and glazing bars closely enough to satisfy a conservation officer.",
+      heroImage: {
+        src: "/images/windows/home-windows---white-casement.jpg",
+        alt: "Timber windows in a period property in a Devon conservation area",
+      },
+      sections: [
+        {
+          h2: "What makes these windows different",
+          paragraphs: [
+            [
+              "A window for a listed building or a conservation area is not a better window. It is a window made to somebody else's drawing, the original one. The job is to match what was there, which usually means matching three things: the section sizes of the frame and sashes, the pattern and thickness of the glazing bars, and how far the window sits back in the reveal.",
+            ],
+            [
+              "That last one is the detail most often missed. An original timber window typically sits well back in the opening, and a replacement fitted flush to the outside face changes the shadow on the whole elevation. Conservation officers notice it immediately, and it is the kind of thing that cannot be corrected afterwards.",
+            ],
+            ["Everything else follows from getting those three right."],
+          ],
+        },
+        {
+          h2: "What a conservation officer actually looks at",
+          paragraphs: [
+            [
+              "In our experience, in roughly this order: whether the window is the same type as the original, whether the sections are as slim, whether the glazing bar pattern matches, what the glass looks like, and how the window sits in the reveal.",
+            ],
+            [
+              "Glass is where modern windows most often give themselves away. Modern float glass is perfectly flat and perfectly even, and in a period elevation that reads as wrong next to original glass. Where it matters, there are glasses made to carry a slight distortion, and on a prominent elevation they are worth the money.",
+            ],
+            [
+              "What is permitted varies enormously between authorities, and between a listed building and an unlisted house in a conservation area, which are often spoken of together and are governed differently. Our guide to ",
+              {
+                text: "planning permission for windows in a conservation area",
+                href: "/blog/planning-permission-windows-conservation-area-devon",
+              },
+              " goes through which case you are in and what each one allows.",
+            ],
+          ],
+          image: {
+            src: "/images/windows/white-casement-windows-in-home.jpg",
+            alt: "Timber casement windows matched to a period Devon elevation",
+          },
+        },
+        {
+          h2: "Double glazing, and when it is possible",
+          paragraphs: [
+            [
+              "The question we are asked most. The answer is that slim double-glazed units, much thinner than a standard modern unit, can often be accommodated in a sash of period proportions without the section having to grow, and that this is accepted in many conservation areas and refused in some. On a listed building it depends on the listing and the officer.",
+            ],
+            [
+              "Where it is not possible, or not permitted, the alternatives are a single-glazed window made properly and draught-sealed, or ",
+              { text: "secondary glazing", href: "/expertise/windows" },
+              " fitted internally, which leaves the original window untouched and is often the easier consent to obtain.",
+            ],
+            [
+              "We would rather tell you which of these is realistic before you apply than after.",
+            ],
+          ],
+        },
+        {
+          h2: "Repair first, where there is something to repair",
+          paragraphs: [
+            [
+              "If the existing windows are original and structurally sound, the right answer may not be new windows at all. ",
+              {
+                text: "Sash window restoration",
+                href: "/expertise/windows/sash-window-restoration",
+              },
+              " keeps the original glass and the original proportions, which no replacement can fully reproduce, and it is almost always the easier consent.",
+            ],
+            [
+              "It is not always possible. Where the timber has gone, it has gone. But it is worth establishing which situation you are in first, because the two routes lead to very different applications.",
+            ],
+          ],
+        },
+        {
+          h2: "Timber, and what lasts here",
+          paragraphs: [
+            [
+              "Most conservation work is in painted softwood, because that is what the originals were, and a painted finish is usually what the officer expects. Where a more durable timber is wanted and the finish will still be painted, Accoya is the one we reach for on exposed elevations, because it is dimensionally very stable, which matters on a sash that has to keep sliding.",
+            ],
+            [
+              "Our comparison of ",
+              {
+                text: "Accoya, oak and softwood on the Devon coast",
+                href: "/blog/accoya-vs-oak-vs-softwood-devon-coast",
+              },
+              " covers the trade-offs. On a listed building the choice may be made for you.",
+            ],
+          ],
+        },
+        {
+          h2: "How we work on these",
+          paragraphs: [
+            [
+              "We survey the existing windows and take the sections off them rather than working from a standard profile, which is the whole point. Where the originals have already been replaced badly, we look at neighbouring properties on the same terrace for the original pattern.",
+            ],
+            [
+              "We can supply drawings and section details for a listed building consent or planning application. We are not planning consultants and we do not submit on your behalf, but the drawings are usually what is asked for.",
+            ],
+            [
+              "If you are at the stage of needing windows priced for an application, ",
+              { text: "send us the details", href: "/free-estimate" },
+              ". The address, whether it is listed or in a conservation area, and a photograph of the existing windows is enough to start.",
+            ],
+          ],
+        },
+      ],
+    },
   },
   doors: {
     "front-doors": {
@@ -481,6 +597,121 @@ export const subServiceContent: Record<
               "If you want to talk through whether oak is the right call for your opening, ",
               { text: "request a free estimate", href: "/free-estimate" },
               " and we will come and take a look.",
+            ],
+          ],
+        },
+      ],
+    },
+    "bifold-doors": {
+      parentSlug: "doors",
+      parentLabel: "Doors",
+      slug: "bifold-doors",
+      h1: "Bifold Doors",
+      title: "Timber Bifold Doors in Exeter & Devon",
+      metaDescription:
+        "Timber bifold doors handmade in our Exeter workshop. Accoya, oak and painted softwood, with slim sightlines and hardware specified for Devon weather.",
+      intro:
+        "Timber bifolding doors made to the width of your opening in our Exeter workshop, with the hardware and threshold detail specified for the elevation they are going into.",
+      heroImage: {
+        src: "/images/doors/white-bi-fold-doors.jpg",
+        alt: "Timber bifold doors opening onto a garden in a Devon home",
+      },
+      sections: [
+        {
+          h2: "Why timber, for a door that moves this much",
+          paragraphs: [
+            [
+              "A bifold set is the hardest-working external joinery in a house. Every leaf is hinged to the next one, the whole run carries its weight on a track, and the entire assembly has to stay square enough to fold and latch after years of being pushed around. That makes timber selection more consequential here than on a door that simply swings.",
+            ],
+            [
+              "What we are looking for is stability: timber that does not move much with moisture, because movement is what turns a smooth-folding set into one that binds. Accoya is the standout for that reason and is what we would specify on an exposed elevation. Oak is heavier and beautiful and works well in the right opening. Painted softwood is the economical choice and performs perfectly adequately on a sheltered wall.",
+            ],
+            [
+              "Our comparison of ",
+              {
+                text: "Accoya, oak and softwood on the Devon coast",
+                href: "/blog/accoya-vs-oak-vs-softwood-devon-coast",
+              },
+              " goes through the trade-offs properly, and on a bifold it is the first decision rather than the last.",
+            ],
+          ],
+        },
+        {
+          h2: "The hardware is most of the engineering",
+          paragraphs: [
+            [
+              "People choose bifolds on the look of the glazing and then live with the hardware. It is the wrong way round.",
+            ],
+            [
+              "The running gear, hinges, rollers, the track, and a locking system that has to engage across several leaves, is what gets used every time the doors are opened, and it is what fails if it was specified down to a price. We would rather fit fewer, better-made sets than compete on the cost of the ironmongery, and on a wide run it is the single place we would not economise.",
+            ],
+            [
+              "Most sets include a traffic door: one leaf that opens on its own like a normal door, so the whole wall does not have to concertina to let somebody out. On a run that will be used daily rather than opened in summer, it is worth having.",
+            ],
+          ],
+          image: {
+            src: "/images/doors/sliding-doors.jpg",
+            alt: "Large-format glazed timber doors made by Devon Joinery",
+          },
+        },
+        {
+          h2: "The threshold, and the detail that causes trouble",
+          paragraphs: [
+            [
+              "A flush threshold, level inside and out, no upstand to step over, is what almost everybody wants, and it is the hardest detail on the whole installation to get right on a wet elevation.",
+            ],
+            [
+              "It can be done, and it needs drainage designed in underneath rather than added afterwards. That means a conversation with whoever is building the opening, before the floor goes down. Where that is not possible, a small weathered upstand is far less trouble and far less likely to let water in during a south-westerly.",
+            ],
+            [
+              "We would rather raise this at drawing stage than explain it afterwards, which is why it is on this page rather than in a footnote.",
+            ],
+          ],
+        },
+        {
+          h2: "How wide, and when something else is better",
+          paragraphs: [
+            [
+              "Bifolds earn their keep on wide openings. Below about two and a half metres you end up with narrow leaves, extra frame lines through a small glazed area, and a stack that eats a noticeable share of the opening you were trying to clear.",
+            ],
+            [
+              "We would rather tell you that than sell you a set that will disappoint. For narrower openings, ",
+              { text: "French doors", href: "/expertise/doors" },
+              " with fixed glazed panels either side usually give more glass and a cleaner elevation for less money. Our guide to ",
+              {
+                text: "bifold versus French doors for a Devon extension",
+                href: "/blog/bifold-vs-french-doors-devon-extension",
+              },
+              " sets out where the line falls and the six questions we would ask first.",
+            ],
+            [
+              "It is also worth checking there is a return wall for the stack to sit against, and that nothing needs to go there: a radiator, a run of units, a sofa.",
+            ],
+          ],
+        },
+        {
+          h2: "Glazing and sightlines",
+          paragraphs: [
+            [
+              "The appeal of a bifold is glass, so the frame should be as slim as it can be while still doing its job. In timber that is a balance: a section slim enough to look right, deep enough to stay straight across a tall leaf and carry a double-glazed unit.",
+            ],
+            [
+              "We make the sections to suit the leaf size rather than running one profile through every job, which is where a made-to-measure set differs from a standard one. Glazing is usually a standard double-glazed unit; where thermal performance matters more, that specification can go further.",
+            ],
+          ],
+        },
+        {
+          h2: "What we need to quote",
+          paragraphs: [
+            [
+              "The structural opening width and height, which way the wall faces and how exposed it is, whether the threshold is to be flush, which way you want the leaves to stack, and the timber and finish you have in mind. A photograph of the opening helps more than a description.",
+            ],
+            [
+              "You can see the wider range on our ",
+              { text: "doors page", href: "/expertise/doors" },
+              ", and when you have the measurements, ",
+              { text: "send us the details", href: "/free-estimate" },
+              ".",
             ],
           ],
         },

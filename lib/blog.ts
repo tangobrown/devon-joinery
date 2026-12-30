@@ -12,9 +12,35 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "bifold-vs-french-doors-devon-extension",
+    title: "Bifold vs French Doors for a Devon Extension",
+    date: "30/12/2026",
+    author: "Devon Joinery",
+    readTime: "8 min read",
+    categories: ["Doors", "Comparisons"],
+    excerpt:
+      "Bifolds open the whole wall and French doors frame a view, and the right answer depends less on the doors than on which wall you are putting them in…",
+    coverImage: "/images/doors/timber-bi-folding-doors.jpg",
+    coverAlt:
+      "Timber bifolding doors opening onto a garden in a Devon extension, made by Devon Joinery",
+  },
+  {
+    slug: "planning-a-bespoke-media-wall",
+    title: "Planning a Bespoke Media Wall: What to Get Right",
+    date: "30/12/2026",
+    author: "Devon Joinery",
+    readTime: "8 min read",
+    categories: ["Media Units", "Guides"],
+    excerpt:
+      "A media wall is joinery built around equipment that changes faster than the joinery does. The decisions that matter are the ones made before anything is cut…",
+    coverImage: "/images/media-units/wall-to-wall-media-unit.jpg",
+    coverAlt:
+      "Bespoke wall-to-wall media unit in a Devon living room, made by Devon Joinery",
+  },
+  {
     slug: "fitted-wardrobes-vs-freestanding",
     title: "Fitted Wardrobes vs Freestanding: What Adds Value",
-    date: "01/11/2026",
+    date: "06/11/2026",
     author: "Devon Joinery",
     readTime: "8 min read",
     categories: ["Storage", "Comparisons"],
@@ -23,6 +49,20 @@ export const posts: BlogPost[] = [
     coverImage: "/images/wardrobes-and-storage/bespoke-wardrobes.jpg",
     coverAlt:
       "Bespoke fitted wardrobes in a Devon bedroom, made by Devon Joinery",
+  },
+  {
+    slug: "bespoke-staircase-cost-devon",
+    title: "How Much Does a Bespoke Staircase Cost?",
+    date: "06/11/2026",
+    author: "Devon Joinery",
+    readTime: "8 min read",
+    categories: ["Staircases", "Guides"],
+    excerpt:
+      "A bespoke staircase has no price list, because it is made once, for one opening. An honest look at what actually drives the number, and where the money goes…",
+    coverImage:
+      "/images/staircases/staircase-in-the-process-of-manufacturing.jpg",
+    coverAlt:
+      "Bespoke timber staircase under construction in the Devon Joinery workshop in Exeter",
   },
   {
     slug: "accoya-vs-oak-vs-softwood-devon-coast",
@@ -38,24 +78,10 @@ export const posts: BlogPost[] = [
       "Timber windows in an exposed coastal Devon property, made by Devon Joinery",
   },
   {
-    slug: "bespoke-staircase-cost-devon",
-    title: "How Much Does a Bespoke Staircase Cost?",
-    date: "01/10/2026",
-    author: "Devon Joinery",
-    readTime: "8 min read",
-    categories: ["Staircases", "Guides"],
-    excerpt:
-      "A bespoke staircase has no price list, because it is made once, for one opening. An honest look at what actually drives the number, and where the money goes…",
-    coverImage:
-      "/images/staircases/staircase-in-the-process-of-manufacturing.jpg",
-    coverAlt:
-      "Bespoke timber staircase under construction in the Devon Joinery workshop in Exeter",
-  },
-  {
     slug: "planning-permission-windows-conservation-area-devon",
     title:
       "Do You Need Planning Permission for New Windows in a Conservation Area?",
-    date: "01/09/2026",
+    date: "04/09/2026",
     author: "Devon Joinery",
     readTime: "8 min read",
     categories: ["Windows", "Guides"],

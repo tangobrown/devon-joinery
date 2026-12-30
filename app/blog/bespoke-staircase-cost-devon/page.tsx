@@ -9,7 +9,7 @@ import { ArrowRightIcon } from "@/components/Icons";
 export const metadata = {
   title: "How Much Does a Bespoke Staircase Cost?",
   description:
-    "What drives the cost of a bespoke staircase in Devon — timber, design, balustrade and fitting — plus realistic price bands and where the money goes.",
+    "What actually drives the cost of a bespoke staircase in Devon — timber, design, balustrade and fitting — and how to get an accurate number for yours.",
   alternates: { canonical: "/blog/bespoke-staircase-cost-devon" },
 };
 

@@ -172,7 +172,7 @@ export const serviceContent: Record<string, ServiceContent> = {
   doors: {
     slug: "doors",
     h1: "Bespoke Doors in Devon",
-    metaTitle: "Bespoke Doors in Exeter, Devon — French & Bifold",
+    metaTitle: "Bespoke Doors in Exeter, Devon — French",
     metaDescription:
       "Front doors, French doors, bifolds, sliders and internal doors — all handcrafted in our Exeter workshop from oak, sapele, Accoya and other premium timbers.",
     intro:
@@ -241,7 +241,8 @@ export const serviceContent: Record<string, ServiceContent> = {
           "Classic double doors that open wide to bring the outside in, ideal for linking living spaces to gardens and patios with plenty of natural light.",
       },
       {
-        label: "Bifolding Doors",
+        label: "Bifold Doors",
+        href: "/expertise/doors/bifold-doors",
         blurb:
           "Space-saving folding panels that concertina neatly to one side, opening up an entire wall for a seamless connection between indoors and out.",
       },
@@ -273,6 +274,12 @@ export const serviceContent: Record<string, ServiceContent> = {
         href: "/blog/accoya-vs-oak-vs-softwood-devon-coast",
         blurb:
           "Which timber actually survives salt air and driving rain, what each one costs to own over twenty years, and where we would spend the money.",
+      },
+      {
+        label: "Bifold vs French Doors for a Devon Extension",
+        href: "/blog/bifold-vs-french-doors-devon-extension",
+        blurb:
+          "Which suits the width of your opening, how they differ on weather and maintenance, and the six questions we ask before specifying either.",
       },
     ],
   },
@@ -364,6 +371,12 @@ export const serviceContent: Record<string, ServiceContent> = {
           "Keeping original sashes rather than replacing them: overhauled mechanism, new cords and weights, slim double glazing, draught seals and redecoration.",
       },
       {
+        label: "Conservation Area & Listed Building Windows",
+        href: "/expertise/windows/conservation-windows",
+        blurb:
+          "Replacement windows matched to the original sections, glazing bars and reveal depth, with slim double glazing where the consent allows it.",
+      },
+      {
         label: "Secondary Glazing",
         blurb:
           "A discreet internal glazed panel fitted behind existing windows to improve thermal and acoustic performance while retaining original joinery.",
@@ -428,6 +441,14 @@ export const serviceContent: Record<string, ServiceContent> = {
           "Styling your media unit is simple: open shelves provide a perfect spot for family photos, books, and collectibles, while closed cabinets keep electronics and remotes out of sight. Adding ambient lighting or decorative back panels can further enhance the unit's visual appeal, and regular reorganization ensures it remains both functional and fresh.",
           "This approach creates a warm, inviting focal point in your living room while keeping your entertainment essentials neatly organized and easily accessible.",
         ],
+      },
+    ],
+    relatedReading: [
+      {
+        label: "Planning a Bespoke Media Wall: What to Get Right",
+        href: "/blog/planning-a-bespoke-media-wall",
+        blurb:
+          "Screen height, sizing the opening for the television after next, cable routes you can still use in five years, and keeping the equipment cool.",
       },
     ],
   },
