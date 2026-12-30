@@ -47,7 +47,7 @@ export function ReviewBadge({ size = "md", variant = "light" }: Props) {
           <span
             className={`font-bold ${isSm ? "text-[12px]" : "text-[13px]"}`}
           >
-            4.9
+            5.0
           </span>
         </div>
         <div
